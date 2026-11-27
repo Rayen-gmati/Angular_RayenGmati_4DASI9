@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#145247"/><stop offset="1" stop-color="#5a9c71"/></linearGradient>
+  </defs>
+  <rect width="900" height="420" fill="url(#bg)"/>
+  <circle cx="700" cy="157" r="68" fill="#f5c46b"/>
+  <path d="M0 328q160-120 305-15t300-13q145-108 295 20v100H0Z" fill="#1e624f"/>
+  <path d="M535 301c-6-94 36-146 127-156-6 79-46 136-127 156Zm0 1c-12-52-43-79-93-82 6 46 36 73 93 82Zm-2 0c-1-42-2-75 0-103" fill="#d6f0cf" stroke="#d6f0cf" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M195 287V154m0 27-36-26m36 49 37-31m-37 60-40-26m40 47 39-34" stroke="#d6f0cf" stroke-width="8" stroke-linecap="round"/>
+  <text x="54" y="92" fill="#d4f0dc" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="5">CONNECTTN</text>
+  <text x="54" y="146" fill="#fff" font-family="Arial,sans-serif" font-size="38" font-weight="700">GREEN TECH</text>
+</svg>

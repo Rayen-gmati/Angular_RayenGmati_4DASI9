@@ -1,0 +1,109 @@
+.hero-section {
+  overflow: hidden;
+  color: #fff;
+  background:
+    radial-gradient(circle at 85% 20%, rgb(91 143 249 / 28%), transparent 28rem),
+    linear-gradient(120deg, #102a56 0%, #174e82 58%, #1c7792 100%);
+}
+
+.hero-section .container {
+  padding-block: 5rem !important;
+}
+
+.eyebrow {
+  color: #3975c4;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.hero-section .eyebrow {
+  color: #a9d8f2;
+}
+
+.hero-section h1 {
+  max-width: 48rem;
+  line-height: 1.12;
+}
+
+.hero-copy {
+  max-width: 42rem;
+  color: rgb(255 255 255 / 78%);
+}
+
+.hero-section .btn-primary {
+  border-color: #f2a74b;
+  background-color: #f2a74b;
+  color: #17314f;
+  font-weight: 700;
+}
+
+.hero-section .btn-primary:hover {
+  border-color: #ffc16f;
+  background-color: #ffc16f;
+}
+
+.hero-mark {
+  display: grid;
+  width: 13rem;
+  height: 13rem;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 25%);
+  border-radius: 3rem;
+  background: rgb(255 255 255 / 8%);
+  color: #fff;
+  font-size: 7rem;
+  font-weight: 800;
+  line-height: 1;
+  transform: rotate(-8deg);
+}
+
+.hero-mark span {
+  color: #f2a74b;
+}
+
+.section-heading {
+  max-width: 44rem;
+}
+
+.conference-card {
+  overflow: hidden;
+  border-radius: 1rem;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.conference-card:hover {
+  box-shadow: 0 1rem 2rem rgb(24 52 86 / 14%) !important;
+  transform: translateY(-5px);
+}
+
+.conference-image {
+  height: 12.5rem;
+  object-fit: cover;
+}
+
+.date-badge {
+  background-color: #eaf2fc;
+  color: #244e7a;
+  white-space: normal;
+}
+
+.conference-address {
+  min-height: 1.5rem;
+}
+
+.organizer-summary {
+  color: #34445a;
+  font-size: 0.9rem;
+}
+
+.organizers-section {
+  background-color: #edf3f8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .conference-card {
+    transition: none;
+  }
+}

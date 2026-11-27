@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#123456"/><stop offset="1" stop-color="#3989a1"/></linearGradient>
+  </defs>
+  <rect width="900" height="420" fill="url(#bg)"/>
+  <circle cx="690" cy="170" r="118" fill="#f3ad50" opacity=".92"/>
+  <path d="M0 340 190 190l135 120 135-160 210 190 120-90 110 100v70H0Z" fill="#0d2946" opacity=".75"/>
+  <circle cx="690" cy="170" r="67" fill="#fff5df"/>
+  <path d="m690 116 15 37 39 3-30 25 10 38-34-21-34 21 10-38-30-25 39-3Z" fill="#f3ad50"/>
+  <text x="54" y="106" fill="#c6e5f1" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="5">CONNECTTN</text>
+  <text x="54" y="160" fill="#fff" font-family="Arial,sans-serif" font-size="42" font-weight="700">INNOVATION</text>
+</svg>

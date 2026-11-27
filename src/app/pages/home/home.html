@@ -1,0 +1,81 @@
+<section class="hero-section">
+  <div class="container py-5 py-lg-6">
+    <div class="row align-items-center">
+      <div class="col-lg-8">
+        <p class="eyebrow mb-3">La communauté qui fait avancer les idées</p>
+        <h1 class="display-4 fw-bold mb-3">Les idées prennent vie quand on se rencontre.</h1>
+        <p class="hero-copy lead mb-4">
+          Découvrez les conférences qui réunissent les talents, les expertises et les
+          nouvelles perspectives en Tunisie.
+        </p>
+        <a class="btn btn-primary btn-lg" href="#conferences">Explorer les conférences</a>
+      </div>
+      <div class="col-lg-4 d-none d-lg-flex justify-content-center" aria-hidden="true">
+        <div class="hero-mark">C<span>+</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="conferences" class="container py-5">
+  <div class="section-heading mb-4">
+    <p class="eyebrow mb-2">À ne pas manquer</p>
+    <h2 class="h1 fw-bold mb-2">Prochaines conférences</h2>
+    <p class="text-secondary mb-0">Réservez votre place et échangez avec des spécialistes.</p>
+  </div>
+
+  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+    @for (conference of conferences; track conference.title) {
+      <div class="col">
+        <article class="card conference-card h-100 border-0 shadow-sm">
+          <img
+            class="card-img-top conference-image"
+            [src]="conference.picture"
+            [alt]="'Illustration de la conférence ' + conference.title"
+          />
+          <div class="card-body d-flex flex-column p-4">
+            <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+              <span class="badge rounded-pill date-badge">{{ conference.date }}</span>
+              @if (conference.available_Places > 0) {
+                <span class="badge text-bg-success">Places disponibles</span>
+              } @else {
+                <span class="badge text-bg-danger">Complet</span>
+              }
+            </div>
+            <h3 class="card-title h5 fw-bold">{{ conference.title }}</h3>
+            <p class="conference-address text-secondary mb-3">
+              <span aria-hidden="true">⌖</span> {{ conference.adress }}
+            </p>
+            @if (conference.available_Places > 0) {
+              <p class="small text-secondary mb-3">
+                {{ conference.available_Places }} places disponibles
+              </p>
+            } @else {
+              <p class="small text-danger mb-3">Aucune place disponible</p>
+            }
+            <div class="organizer-summary mt-auto pt-3 border-top">
+              <span class="fw-semibold">Organisée par :</span>
+              @for (organizer of conference.organizers; track organizer.id; let last = $last) {
+                <span>
+                  {{ organizer.name }}@if (!last) {, }
+                </span>
+              } @empty {
+                <span class="text-secondary">Aucun organisateur</span>
+              }
+            </div>
+          </div>
+        </article>
+      </div>
+    } @empty {
+      <div class="col-12">
+        <p class="alert alert-info mb-0">Aucune conférence n’est programmée pour le moment.</p>
+      </div>
+    }
+  </div>
+</section>
+
+<section id="organizers" class="organizers-section py-5">
+  <div class="container">
+    <app-organizer-list />
+  </div>
+</section>

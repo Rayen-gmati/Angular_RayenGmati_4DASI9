@@ -1,0 +1,44 @@
+.navbar {
+  position: relative;
+  z-index: 1;
+}
+
+.navbar-brand {
+  color: #17385f;
+  font-size: 1.15rem;
+}
+
+.brand-mark {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border-radius: 0.65rem;
+  background: #174e82;
+  color: #fff;
+}
+
+.brand-accent {
+  color: #e58b2d;
+}
+
+.navbar .nav-link {
+  color: #42546a;
+  font-weight: 600;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+  color: #174e82;
+}
+
+@media (max-width: 400px) {
+  .navbar-nav {
+    gap: 0 !important;
+  }
+
+  .navbar-nav .nav-link {
+    padding-inline: 0.45rem;
+    font-size: 0.88rem;
+  }
+}
